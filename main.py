@@ -1,5 +1,5 @@
 """Chương trình menu dòng lệnh nhật ký quẹt thẻ Viettel Tower. Chạy: python main.py"""
-from Session03.Bai05.quet_the import make_logs, to_text, latest, add_swipe, count_card, busiest_hour, benchmark
+from quet_the import make_logs, to_text, latest, add_swipe, count_card, busiest_hour, benchmark
 
 SIZES = (20000, 40000, 80000)
 
@@ -34,10 +34,9 @@ def add_menu(logs):
     time_text = input("Giờ quẹt (HH:MM): ").strip()
     try:
         entry = add_swipe(logs, card, time_text)
-        print(f"Đã ghi: {to_text(entry[1])} | {entry[0]}")
+        print(f"Đã ghi lượt {entry[0]} lúc {to_text(entry[1])}. Tổng {len(logs)} lượt.")
     except ValueError as err:
         print(f"Lỗi: {err}.")
-
 
 def search_menu(logs):
     """Chức năng 3, menu phụ: 1 số lượt của một thẻ, 2 giờ đông nhất."""

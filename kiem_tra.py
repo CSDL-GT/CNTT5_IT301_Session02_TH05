@@ -7,6 +7,7 @@ import os as _os
 import subprocess as _sp
 import sys as _sys
 import threading as _threading
+from quet_the import make_logs, parse_time, latest, add_swipe, count_card, busiest_hour, benchmark
 
 
 def run_limited(task, seconds, message):
@@ -52,7 +53,6 @@ def appear_in_order(out, lines):
         pos = k + len(line)
 
 
-from Session03.Bai05.quet_the import make_logs, parse_time, latest, add_swipe, count_card, busiest_hour, benchmark
 
 
 def raises(message, task):
